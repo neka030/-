@@ -24,8 +24,15 @@ jobs:
         with:
           gradle-version: '8.8'
 
+            - name: Check project files
+        run: |
+          pwd
+          ls -la
+          find . -maxdepth 4 -name settings.gradle -o -name build.gradle
+
       - name: Build mod
-        run: gradle build
+        run: gradle build --stacktrace
+      
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
