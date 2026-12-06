@@ -19,23 +19,24 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Setup Gradle 8.8
+      - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.8'
 
-            - name: Check project files
+      - name: Check project files
         run: |
           pwd
           ls -la
-          find . -maxdepth 4 -name settings.gradle -o -name build.gradle
+          find . -maxdepth 5 \( -name settings.gradle -o -name build.gradle \) -print
 
       - name: Build mod
         run: gradle build --stacktrace
-      
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: DiseaseCraft-JAR
+          path: build/libs/*.jar
+
           path: build/libs/*.jar
