@@ -38,4 +38,4 @@ jobs:
           name: DiseaseCraft-JAR
           path: build/libs/*.jar
 
-          path: build/libs/*.jar
+        
