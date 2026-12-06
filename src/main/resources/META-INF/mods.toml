@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="diseasecraft"
+version="1.0.0"
+displayName="DiseaseCraft"
+authors="DiseaseCraft Team"
+description="""Добавляет 150 игровых заболеваний, случайные заражения каждые 3–4 минуты и команды просмотра/лечения."""
+[[dependencies.diseasecraft]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.diseasecraft]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
